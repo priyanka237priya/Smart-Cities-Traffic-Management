@@ -1,0 +1,43 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="GJjJt7oosaEzkqKHLAGI">
+    <mxGraphModel dx="892" dy="613" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-43" edge="1" parent="1" source="QlWi4j-SZHknjrIeRDuZ-18" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlWi4j-SZHknjrIeRDuZ-42" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;strokeColor=#9DB8F2;strokeWidth=1;arcSize=18;fontSize=12;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&#xa;Raw Data (Traffic &amp;amp; Grievance CSVs)&#xa;&#xa;" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-45" edge="1" parent="1" source="QlWi4j-SZHknjrIeRDuZ-42" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlWi4j-SZHknjrIeRDuZ-44" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-42" parent="1" style="whiteSpace=wrap;html=1;fillColor=#EEF4FF;strokeColor=#9DB8F2;fontColor=#1B1F24;rounded=1;roundedPerimeter=1;strokeWidth=1;arcSize=18;" value="&lt;span style=&quot;font-family: monospace;&quot;&gt;AWS S3 &amp;amp; Airbyte(Data Lake &amp;amp; Ingestion)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-47" edge="1" parent="1" source="QlWi4j-SZHknjrIeRDuZ-44" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlWi4j-SZHknjrIeRDuZ-46" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-44" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;span style=&quot;font-size: 12px;&quot;&gt;Python ,Polars,PySpark(Data Cleaning)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="300" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-49" edge="1" parent="1" source="QlWi4j-SZHknjrIeRDuZ-46" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlWi4j-SZHknjrIeRDuZ-48" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-46" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;span style=&quot;color: rgb(27, 31, 36); font-size: 12px; background-color: rgb(241, 243, 244); float: none; display: inline !important;&quot;&gt;PostgreSQL (smart_city Database)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-51" edge="1" parent="1" source="QlWi4j-SZHknjrIeRDuZ-48" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="QlWi4j-SZHknjrIeRDuZ-50" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-48" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;dbt Core (SQL Marts &amp;amp; Tests)&lt;/span&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="QlWi4j-SZHknjrIeRDuZ-50" parent="1" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="Power BI Dashboard &amp;amp; ML Classifier" vertex="1">
+          <mxGeometry height="60" width="120" x="365" y="590" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

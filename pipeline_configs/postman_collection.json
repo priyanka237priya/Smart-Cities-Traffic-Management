@@ -1,0 +1,67 @@
+{
+  "info": {
+    "name": "Smart City Grievance & Traffic API",
+    "description": "Sample API requests and responses for submitting citizen grievances and querying traffic status.",
+    "schema": "https://getpostman.com"
+  },
+  "item": [
+    {
+      "name": "POST - Submit & Classify Citizen Grievance",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"grievance_id\": \"GRVH900615\",\n  \"complaint_text\": \"Major water pipe burst near Anna Nagar main junction causing road flooding\",\n  \"ward\": \"Zone-4\"\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8000/api/v1/grievances/classify",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "grievances", "classify"]
+        }
+      },
+      "response": [
+        {
+          "name": "201 Created - Auto-Routed",
+          "status": "Created",
+          "code": 201,
+          "body": "{\n  \"grievance_id\": \"GRVH900615\",\n  \"predicted_category\": \"Water Supply\",\n  \"confidence\": 0.91,\n  \"decision_status\": \"Auto-Route to Department\"\n}"
+        }
+      ]
+    },
+    {
+      "name": "GET - Daily Traffic Summary",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:8000/api/v1/traffic/summary?day=Tuesday",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["api", "v1", "traffic", "summary"],
+          "query": [
+            {
+              "key": "day",
+              "value": "Tuesday"
+            }
+          ]
+        }
+      },
+      "response": [
+        {
+          "name": "200 OK - Traffic Summary",
+          "status": "OK",
+          "code": 200,
+          "body": "{\n  \"day_of_week\": \"Tuesday\",\n  \"avg_vehicles\": 114.22,\n  \"peak_vehicles\": 279,\n  \"dominant_situation\": \"normal\"\n}"
+        }
+      ]
+    }
+  ]
+}

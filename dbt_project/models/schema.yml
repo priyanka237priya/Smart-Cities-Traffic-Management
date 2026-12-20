@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: mart_city_summary
+    description: "Daily aggregated smart city traffic summary built from PostgreSQL traffic_data."
+    columns:
+      - name: date
+        description: "Calendar date of recorded traffic."
+        tests:
+          - unique
+          - not_null
+      - name: total_vehicles
+        description: "Total vehicle count across all intervals on that date."
+        tests:
+          - not_null
+      - name: peak_vehicles
+        description: "Maximum vehicles recorded in a single interval."
+        tests:
+          - not_null
+
+  - name: grievance_data
+    description: "Cleaned citizen grievance records classified by department."
+    columns:
+      - name: grievance_id
+        description: "Unique identifier for each citizen complaint."
+        tests:
+          - unique
+          - not_null
+      - name: category
+        description: "Assigned municipal department category."
+        tests:
+          - not_null

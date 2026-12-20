@@ -1,0 +1,83 @@
+[0m15:40:52.015234 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000128774A2510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001287501CCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012879EAF9D0>]}
+
+
+============================== 15:40:52.023282 | 2e8ef49a-7765-4216-92e2-a01be4de84e2 ==============================
+[0m15:40:52.023282 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:40:52.024324 [debug] [MainThread]: running dbt with arguments {'version_check': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'target_path': 'None', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\MOHIDEEN\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\MOHIDEEN\\Documents\\Smart cities -Traffic management\\dbt_project\\logs'}
+[0m15:40:52.097990 [info ] [MainThread]: dbt version: 1.12.8
+[0m15:40:52.098779 [info ] [MainThread]: python version: 3.14.7
+[0m15:40:52.099384 [info ] [MainThread]: python path: C:\Users\MOHIDEEN\Documents\Smart cities -Traffic management\.venv\Scripts\python.exe
+[0m15:40:52.099937 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:40:52.100578 [info ] [MainThread]: Using profiles dir at C:\Users\MOHIDEEN\.dbt
+[0m15:40:52.101105 [info ] [MainThread]: Using profiles.yml file at C:\Users\MOHIDEEN\.dbt\profiles.yml
+[0m15:40:52.101630 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\MOHIDEEN\Documents\Smart cities -Traffic management\dbt_project\dbt_project.yml
+[0m15:40:52.321053 [info ] [MainThread]: Configuration:
+[0m15:40:52.322123 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m15:40:52.322995 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:40:52.323824 [info ] [MainThread]: Required dependencies:
+[0m15:40:52.325098 [debug] [MainThread]: Executing "git --help"
+[0m15:40:52.477000 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:40:52.478591 [debug] [MainThread]: STDERR: "b''"
+[0m15:40:52.479289 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:40:52.479968 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:40:52.480856 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:40:52.481711 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\MOHIDEEN\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:40:52.483285 [debug] [MainThread]: Command `dbt debug` failed at 15:40:52.483050 after 0.84 seconds
+[0m15:40:52.483891 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012879F5BCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001287A0B3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012875019E10>]}
+[0m15:40:52.484437 [debug] [MainThread]: Flushing usage events
+[0m15:40:55.097639 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:43:07.808444 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1325E2510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B13015CCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B134FEF9D0>]}
+
+
+============================== 15:43:07.815751 | bb64a7d2-aa8a-40ac-b32e-ab7af72ea837 ==============================
+[0m15:43:07.815751 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:43:07.816830 [debug] [MainThread]: running dbt with arguments {'maximum_seed_size_mib': '1', 'no_print': 'None', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'static_parser': 'True', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\MOHIDEEN\\.dbt', 'invocation_command': 'dbt debug --config-dir', 'hints_enabled': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'use_colors': 'True', 'log_path': 'C:\\Users\\MOHIDEEN\\Documents\\Smart cities -Traffic management\\dbt_project\\logs'}
+[0m15:43:07.872606 [info ] [MainThread]: To view your profiles.yml file, run:
+
+start C:\Users\MOHIDEEN\.dbt
+[0m15:43:07.874140 [debug] [MainThread]: Command `dbt debug` succeeded at 15:43:07.873929 after 0.29 seconds
+[0m15:43:07.874691 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B134E23E10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1350A8710>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002B1350C4490>]}
+[0m15:43:07.875305 [debug] [MainThread]: Flushing usage events
+[0m15:43:10.091645 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m15:46:53.929172 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B9979E510>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B9731CCD0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B9C1AF9D0>]}
+
+
+============================== 15:46:53.936494 | a8bf76c4-31c2-4abe-859e-63773e9c5298 ==============================
+[0m15:46:53.936494 [info ] [MainThread]: Running with dbt=1.12.8
+[0m15:46:53.937525 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'profiles_dir': 'C:\\Users\\MOHIDEEN\\.dbt', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\MOHIDEEN\\Documents\\Smart cities -Traffic management\\dbt_project\\logs'}
+[0m15:46:53.991993 [info ] [MainThread]: dbt version: 1.12.8
+[0m15:46:53.992767 [info ] [MainThread]: python version: 3.14.7
+[0m15:46:53.993498 [info ] [MainThread]: python path: C:\Users\MOHIDEEN\Documents\Smart cities -Traffic management\.venv\Scripts\python.exe
+[0m15:46:53.994112 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m15:46:53.994781 [info ] [MainThread]: Using profiles dir at C:\Users\MOHIDEEN\.dbt
+[0m15:46:53.995349 [info ] [MainThread]: Using profiles.yml file at C:\Users\MOHIDEEN\.dbt\profiles.yml
+[0m15:46:53.996126 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\MOHIDEEN\Documents\Smart cities -Traffic management\dbt_project\dbt_project.yml
+[0m15:46:54.177129 [info ] [MainThread]: Configuration:
+[0m15:46:54.177958 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m15:46:54.178637 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m15:46:54.179216 [info ] [MainThread]: Required dependencies:
+[0m15:46:54.179808 [debug] [MainThread]: Executing "git --help"
+[0m15:46:54.284920 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m15:46:54.285636 [debug] [MainThread]: STDERR: "b''"
+[0m15:46:54.286228 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m15:46:54.286835 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m15:46:54.287515 [info ] [MainThread]: [31m1 check failed:[0m
+[0m15:46:54.288156 [info ] [MainThread]: dbt looked for a profiles.yml file in C:\Users\MOHIDEEN\.dbt\profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m15:46:54.289537 [debug] [MainThread]: Command `dbt debug` failed at 15:46:54.289341 after 0.63 seconds
+[0m15:46:54.290055 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B9C25BCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B9C3C3770>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000027B97319E10>]}
+[0m15:46:54.290590 [debug] [MainThread]: Flushing usage events
+[0m15:46:56.656843 [debug] [MainThread]: An error was encountered while trying to flush usage events
