@@ -1,7 +1,7 @@
 # 🚦 Smart Cities: Traffic Management & Citizen Grievance Analytics
 
 ## 📌 Project Overview
-Urban areas face severe traffic congestion during peak hours alongside delays in resolving citizen complaints due to manual sorting. This project builds an end-to-end data analytics and machine learning solution to monitor city traffic patterns, uncover congestion bottlenecks, and automate citizen grievance routing across municipal departments.
+Urban areas face severe traffic congestion during peak hours alongside delays in resolving citizen complaints due to manual sorting. This project builds an end-to-end data analytics and machine learning solution to monitor city traffic patterns, uncover congestion bottlenecks, and automate citizen grievance routing across municipal departments. 
 
 ---
 
